@@ -35,6 +35,27 @@ table {
   }
 }
 
+.news-older {
+  summary {
+    color: var(--global-theme-color);
+    cursor: pointer;
+  }
+
+  .news-hide-older {
+    display: none;
+  }
+
+  &[open] {
+    .news-show-older {
+      display: none;
+    }
+
+    .news-hide-older {
+      display: inline;
+    }
+  }
+}
+
 a,
 table.table a {
   color: var(--global-theme-color);
