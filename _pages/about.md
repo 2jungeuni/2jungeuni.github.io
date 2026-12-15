@@ -27,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 <div class="postdoc-opportunities">
-  <p>I am open to postdoctoral research opportunities in the United States or Europe starting in September 2027.</p>
+  <p>🔔 I am open to postdoctoral research opportunities in the United States or Europe starting in September 2027.</p>
 </div>
 
 I am a Ph.D. candidate in Electrical Engineering at Ulsan National Institute of Science and Technology (UNIST), under the supervision of [Prof. Jeong hwan Jeon](https://rml.unist.ac.kr). I was previously a visiting graduate researcher at the University of California, Los Angeles (UCLA), advised by [Prof. Youngseo Kim](https://sites.google.com/cornell.edu/youngseokim/human-lab).
