@@ -26,10 +26,6 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
-<div class="postdoc-opportunities">
-  <p>🔔 I am open to postdoctoral research opportunities in the United States or Europe starting in September 2027.</p>
-</div>
-
 I am a Ph.D. candidate in Electrical Engineering at Ulsan National Institute of Science and Technology (UNIST), under the supervision of [Prof. Jeong hwan Jeon](https://rml.unist.ac.kr). I was previously a visiting graduate researcher at the University of California, Los Angeles (UCLA), advised by [Prof. Youngseo Kim](https://sites.google.com/cornell.edu/youngseokim/human-lab).
 
 My research focuses on multi-agent coordination, reinforcement learning, optimization, and safe control for large-scale mobility systems. I aim to bridge theoretical foundations in optimization with practical machine learning frameworks to enable sustainable and scalable autonomous mobility systems.
