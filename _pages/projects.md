@@ -26,7 +26,7 @@ nav_order: 3
       <div class="card-body">
         <h3 class="card-title">Optimization &amp; AI</h3>
         <p class="mb-2"><span class="text-muted">English · Coming soon</span></p>
-        <a class="btn btn-outline-secondary btn-block" href="{{ '/assets/pdf/Portfolio_Optimization_AI_Jungeun_Lee.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">📄 Korean · PDF</a>
+        <a class="btn btn-outline-secondary btn-block" href="{{ '/assets/pdf/Portfolio_Optimization_AI_Jungeun_Lee.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">📄 PDF in Korean</a>
       </div>
     </div>
   </div>
