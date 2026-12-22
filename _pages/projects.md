@@ -10,3 +10,24 @@ nav_order: 3
 <div style="width: 50%; margin: 0 auto;">
   {% include figure.liquid loading="eager" path="assets/img/research_areas.png" alt="Research areas: robotics and smart mobility systems, linked by optimization, control, and AI." class="img-fluid" %}
 </div>
+
+<div class="row mt-4">
+  <div class="col-md-6 mb-3">
+    <div class="card h-100" style="border-color: var(--global-divider-color);">
+      <div class="card-body">
+        <h3 class="card-title">Optimization &amp; AI</h3>
+        <p class="mb-2"><span class="text-muted">English · Coming soon</span></p>
+        <a class="btn btn-outline-secondary btn-sm" href="{{ '/assets/pdf/Portfolio_Optimization_AI_Jungeun_Lee.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">📄 Korean · PDF</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-6 mb-3">
+    <div class="card h-100" style="border-color: var(--global-divider-color);">
+      <div class="card-body">
+        <h3 class="card-title">Robot Control &amp; AI</h3>
+        <p class="mb-2"><span class="text-muted">English · Coming soon</span></p>
+        <span class="text-muted">Korean · Coming soon</span>
+      </div>
+    </div>
+  </div>
+</div>
