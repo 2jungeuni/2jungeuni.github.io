@@ -26,7 +26,7 @@ nav_order: 3
       <div class="card-body">
         <h3 class="card-title">Optimization &amp; AI</h3>
         <a class="btn btn-outline-secondary btn-block" style="padding: 0.35rem 1rem; text-transform: none;" href="{{ '/projects/optimization-ai-english/' | relative_url }}" target="_blank" rel="noopener noreferrer">📄 PDF in English</a>
-        <a class="btn btn-outline-secondary btn-block" style="padding: 0.35rem 1rem; text-transform: none;" href="{{ '/projects/optimization-ai-korean/' | relative_url }}" target="_blank" rel="noopener noreferrer">📄 PDF in Korean</a>
+        <a class="btn btn-outline-secondary btn-block" style="padding: 0.35rem 1rem; margin-top: 0.5rem; text-transform: none;" href="{{ '/projects/optimization-ai-korean/' | relative_url }}" target="_blank" rel="noopener noreferrer">📄 PDF in Korean</a>
       </div>
     </div>
   </div>
