@@ -15,7 +15,7 @@ nav_order: 3
   <div class="col-md-6 mb-3">
     <div class="card h-100" style="border-color: var(--global-divider-color);">
       <div class="card-body">
-         <h3 class="card-title">Robot Control &amp; AI</h3>
+        <h3 class="card-title" style="font-size: 1.5rem;">Robot Control &amp; AI</h3>
         <p class="mb-2"><span class="text-muted">English · Coming soon</span></p>
         <span class="text-muted">Korean · Coming soon</span>
       </div>
@@ -24,7 +24,7 @@ nav_order: 3
   <div class="col-md-6 mb-3">
     <div class="card h-100" style="border-color: var(--global-divider-color);">
       <div class="card-body">
-        <h3 class="card-title">Optimization &amp; AI</h3>
+        <h3 class="card-title" style="font-size: 1.5rem;">Optimization &amp; AI</h3>
         <a class="btn btn-outline-secondary btn-block" style="padding: 0.35rem 1rem; text-transform: none;" href="{{ '/projects/optimization-ai-english/' | relative_url }}" target="_blank" rel="noopener noreferrer">📄 PDF in English</a>
         <a class="btn btn-outline-secondary btn-block" style="padding: 0.35rem 1rem; margin-top: 0.5rem; text-transform: none;" href="{{ '/projects/optimization-ai-korean/' | relative_url }}" target="_blank" rel="noopener noreferrer">📄 PDF in Korean</a>
       </div>
