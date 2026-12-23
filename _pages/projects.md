@@ -15,7 +15,7 @@ nav_order: 3
   <div class="col-md-6 mb-3">
     <div class="card h-100" style="border-color: var(--global-divider-color);">
       <div class="card-body">
-        <h3 class="card-title" style="font-size: 1.5rem;">Robot Control &amp; AI</h3>
+        <h3 class="card-title" style="font-size: 1.5rem;">Control &amp; AI</h3>
         <p class="mb-2"><span class="text-muted">English · Coming soon</span></p>
         <span class="text-muted">Korean · Coming soon</span>
       </div>
